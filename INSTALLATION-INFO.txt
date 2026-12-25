@@ -1,0 +1,11 @@
+GÖZCÜ — INSTALLATION INFORMATION
+
+GozcuModern-Setup.exe: Opens the installer and installs the app with its required components.
+GozcuModern-Full-Package.zip: Contains the app, required runtime files, and source code. Extract the entire ZIP before running Gozcu.exe.
+
+Overview > Analyze system evaluates live CPU/GPU temperature and load plus RAM usage, then shows a 35-second notification.
+The Game Overlay page shows FPS summaries and frame-stutter counts for sessions measured while the HUD is active.
+Display layout changes may fall back to Windows' built-in display mode switcher. Unconfirmed changes revert after 15 seconds.
+The white theme has been removed. Dark Gray has been neutralized, and sidebar icons use distinct colors.
+The Overclock page shows live GPU core/memory clocks, temperature, hotspot, voltage, power, load, fan, and VRAM when sensors support them.
+On first launch, the app detects the Windows display language. The selected language is saved for later launches.
