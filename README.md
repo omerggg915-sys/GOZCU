@@ -4,7 +4,7 @@ A customizable Windows hardware monitoring dashboard. Its animated HTML interfac
 
 ## Installation and launch
 
-Run `GozcuModern-Setup.exe` from the GitHub release. The installer installs the app for the current Windows account under `%LocalAppData%\Programs\Gozcu`, adds a Start menu shortcut, and creates a desktop shortcut by default. The install location and desktop shortcut can be changed in the installer.
+Run `Gozcu-Setup.exe` from the GitHub release. The installer installs the app for the current Windows account under `%LocalAppData%\Programs\Gozcu`, adds a Start menu shortcut, and creates a desktop shortcut by default. The install location and desktop shortcut can be changed in the installer.
 
 The installer includes the app, hardware libraries, logos, the game overlay tool, the CPU runtime for local AI, the PawnIO sensor driver, and PawnIO modules required for active RAM CL readings. It also installs the web interface and WebView2 bridge files. If the WebView2 Evergreen Runtime is unavailable, the app falls back to its native WinForms interface. The runtime may already be present with Microsoft Edge or can be installed separately. AI model weights are not bundled; choose and download a model from Settings. Windows requests administrator approval when PawnIO is installed. GÖZCÜ also requests administrator privileges when launched. Windows 10/11 and .NET Framework 4.7.2 or later are required. The .NET Framework installer is not bundled.
 
